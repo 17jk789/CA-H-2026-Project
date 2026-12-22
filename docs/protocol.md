@@ -65,7 +65,7 @@ serial.open(IQODevice::ReadWrite);
 ```json
 {
   "type": "ready",
-  "state": "idle"
+  "session_id": 1234
 }
 ```
 
